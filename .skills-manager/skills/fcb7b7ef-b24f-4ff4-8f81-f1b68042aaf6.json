@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcb7b7ef-b24f-4ff4-8f81-f1b68042aaf6",
+  "path": "openai-whisper",
+  "path_key": "openai-whisper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

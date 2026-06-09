@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "826b318d-00d1-4563-bb2f-47d823963604",
+  "path": "tutor-skills",
+  "path_key": "tutor-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

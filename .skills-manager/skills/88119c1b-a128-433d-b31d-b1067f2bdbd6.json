@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88119c1b-a128-433d-b31d-b1067f2bdbd6",
+  "path": "deep-research",
+  "path_key": "deep-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

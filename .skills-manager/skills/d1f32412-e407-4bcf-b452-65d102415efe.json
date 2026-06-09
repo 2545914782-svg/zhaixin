@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1f32412-e407-4bcf-b452-65d102415efe",
+  "path": "install-futu-opend",
+  "path_key": "install-futu-opend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

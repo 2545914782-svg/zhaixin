@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7e8b237-3bff-4ce0-b662-512c117e4525",
+  "path": "boss-skills",
+  "path_key": "boss-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "509ab53c-ebb3-48e6-9b72-ff84f049b034",
+  "path": "aihot",
+  "path_key": "aihot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

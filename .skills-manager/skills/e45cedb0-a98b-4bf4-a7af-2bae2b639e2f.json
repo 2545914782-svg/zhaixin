@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e45cedb0-a98b-4bf4-a7af-2bae2b639e2f",
+  "path": "promo-creator-skills",
+  "path_key": "promo-creator-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

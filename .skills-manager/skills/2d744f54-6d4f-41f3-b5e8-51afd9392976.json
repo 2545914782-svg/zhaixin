@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d744f54-6d4f-41f3-b5e8-51afd9392976",
+  "path": "perplexity",
+  "path_key": "perplexity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

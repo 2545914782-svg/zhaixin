@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da44ad53-9458-475d-b7d9-682b20b77e8e",
+  "path": "cli-anything-hub",
+  "path_key": "cli-anything-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

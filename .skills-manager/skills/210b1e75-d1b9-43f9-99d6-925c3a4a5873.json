@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "210b1e75-d1b9-43f9-99d6-925c3a4a5873",
+  "path": "product-showcase-site",
+  "path_key": "product-showcase-site",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

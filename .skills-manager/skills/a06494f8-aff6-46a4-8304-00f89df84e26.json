@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a06494f8-aff6-46a4-8304-00f89df84e26",
+  "path": "tencent-esign-contract",
+  "path_key": "tencent-esign-contract",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

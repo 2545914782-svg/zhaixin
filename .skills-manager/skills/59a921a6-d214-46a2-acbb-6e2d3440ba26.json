@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59a921a6-d214-46a2-acbb-6e2d3440ba26",
+  "path": "education",
+  "path_key": "education",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

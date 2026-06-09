@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "094c00e3-95a0-4e96-bceb-76eb5ce20cf3",
+  "path": "idea-validator",
+  "path_key": "idea-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

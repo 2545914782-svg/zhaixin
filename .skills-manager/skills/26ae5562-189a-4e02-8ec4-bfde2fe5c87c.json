@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26ae5562-189a-4e02-8ec4-bfde2fe5c87c",
+  "path": "markitdown-skill",
+  "path_key": "markitdown-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

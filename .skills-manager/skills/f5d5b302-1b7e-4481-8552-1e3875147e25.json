@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5d5b302-1b7e-4481-8552-1e3875147e25",
+  "path": "vip-skill",
+  "path_key": "vip-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

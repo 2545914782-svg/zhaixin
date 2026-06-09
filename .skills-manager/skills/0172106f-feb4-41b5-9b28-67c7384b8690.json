@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0172106f-feb4-41b5-9b28-67c7384b8690",
+  "path": "legal-logic-analysis",
+  "path_key": "legal-logic-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

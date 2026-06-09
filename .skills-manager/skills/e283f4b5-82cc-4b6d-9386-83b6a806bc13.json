@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e283f4b5-82cc-4b6d-9386-83b6a806bc13",
+  "path": "smooth-browser",
+  "path_key": "smooth-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

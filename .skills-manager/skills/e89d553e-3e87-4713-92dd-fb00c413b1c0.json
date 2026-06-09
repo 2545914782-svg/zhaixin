@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e89d553e-3e87-4713-92dd-fb00c413b1c0",
+  "path": "minimax-pdf",
+  "path_key": "minimax-pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

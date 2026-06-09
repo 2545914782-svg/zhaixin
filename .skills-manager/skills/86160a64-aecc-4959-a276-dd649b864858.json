@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86160a64-aecc-4959-a276-dd649b864858",
+  "path": "wechat-article-pro",
+  "path_key": "wechat-article-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

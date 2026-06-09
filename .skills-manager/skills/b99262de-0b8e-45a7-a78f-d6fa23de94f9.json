@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b99262de-0b8e-45a7-a78f-d6fa23de94f9",
+  "path": "anti-distill",
+  "path_key": "anti-distill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

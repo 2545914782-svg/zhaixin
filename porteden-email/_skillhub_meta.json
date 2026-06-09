@@ -1,0 +1,9 @@
+{
+  "name": "PortEden Email",
+  "slug": "porteden-email",
+  "version": "1.0.5",
+  "installedAt": 1779551533817,
+  "source": "marketplace",
+  "iconSource": "porteden-email",
+  "preinstalledTemplate": true
+}

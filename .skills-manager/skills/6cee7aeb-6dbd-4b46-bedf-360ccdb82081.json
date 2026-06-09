@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cee7aeb-6dbd-4b46-bedf-360ccdb82081",
+  "path": "yourself-skill",
+  "path_key": "yourself-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

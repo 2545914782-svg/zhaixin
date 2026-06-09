@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3f2f072-8343-4ef9-ac7a-409eb5082149",
+  "path": "wechat-miniprogram",
+  "path_key": "wechat-miniprogram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

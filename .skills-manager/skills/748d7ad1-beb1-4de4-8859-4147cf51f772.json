@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "748d7ad1-beb1-4de4-8859-4147cf51f772",
+  "path": "marketing-skills",
+  "path_key": "marketing-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

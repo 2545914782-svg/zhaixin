@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c38f246-90ba-45ae-8df8-276d1a6ccd4c",
+  "path": "stagehand-browser-cli",
+  "path_key": "stagehand-browser-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

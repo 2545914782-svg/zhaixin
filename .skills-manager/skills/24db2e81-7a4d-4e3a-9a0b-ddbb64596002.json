@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24db2e81-7a4d-4e3a-9a0b-ddbb64596002",
+  "path": "deck-generator",
+  "path_key": "deck-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

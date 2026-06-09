@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "777ec286-293b-4bab-9702-d492b370c3e3",
+  "path": "arxiv-watcher",
+  "path_key": "arxiv-watcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c2b5834-0826-4bb7-bb9b-fc10e5bad4aa",
+  "path": "browser-cash",
+  "path_key": "browser-cash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "PDF 文档生成",
+  "slug": "minimax-pdf",
+  "version": "1.0.0",
+  "installedAt": 1779551533812,
+  "source": "marketplace",
+  "iconSource": "minimax-pdf",
+  "preinstalledTemplate": true
+}

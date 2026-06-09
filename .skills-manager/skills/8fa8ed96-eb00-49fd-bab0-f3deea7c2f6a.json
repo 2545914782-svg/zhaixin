@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fa8ed96-eb00-49fd-bab0-f3deea7c2f6a",
+  "path": "static-app",
+  "path_key": "static-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

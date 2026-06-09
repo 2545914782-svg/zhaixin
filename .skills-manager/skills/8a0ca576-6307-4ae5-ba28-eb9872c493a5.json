@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a0ca576-6307-4ae5-ba28-eb9872c493a5",
+  "path": "nuwa-skill",
+  "path_key": "nuwa-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b721c9b1-367e-4123-be98-ea7f9c80b1fc",
+  "path": "prompt-engineering-expert",
+  "path_key": "prompt-engineering-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

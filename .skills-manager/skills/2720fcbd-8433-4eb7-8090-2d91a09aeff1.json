@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2720fcbd-8433-4eb7-8090-2d91a09aeff1",
+  "path": "fbs-bookwriter",
+  "path_key": "fbs-bookwriter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

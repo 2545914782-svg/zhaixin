@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "967fd39b-1641-4b44-a91b-ffa90b89ef54",
+  "path": "sales-pipeline",
+  "path_key": "sales-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29c03bb0-1833-4f88-8414-3a5e742731ed",
+  "path": "gmail",
+  "path_key": "gmail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7981b70-e4db-449c-a81c-dde222d65285",
+  "path": "x-longform-post",
+  "path_key": "x-longform-post",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

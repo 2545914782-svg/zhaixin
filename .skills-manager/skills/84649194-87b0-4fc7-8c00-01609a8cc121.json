@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84649194-87b0-4fc7-8c00-01609a8cc121",
+  "path": "jiaozhen-factcheck",
+  "path_key": "jiaozhen-factcheck",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

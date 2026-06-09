@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a968614-a032-481e-b00c-6fad00d836c6",
+  "path": "cangjie-skill",
+  "path_key": "cangjie-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9db16d72-9665-4ee8-b2ac-583a73749e4f",
+  "path": "market-researcher",
+  "path_key": "market-researcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

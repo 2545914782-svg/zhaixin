@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de900a66-45b3-45e3-95d3-5aba982e2490",
+  "path": "sales-playbook",
+  "path_key": "sales-playbook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15dd7e14-d8da-4260-936f-a7b651dd32df",
+  "path": "gif-sticker-maker",
+  "path_key": "gif-sticker-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

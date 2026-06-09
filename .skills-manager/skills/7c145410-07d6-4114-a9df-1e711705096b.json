@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c145410-07d6-4114-a9df-1e711705096b",
+  "path": "cos-vectors",
+  "path_key": "cos-vectors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

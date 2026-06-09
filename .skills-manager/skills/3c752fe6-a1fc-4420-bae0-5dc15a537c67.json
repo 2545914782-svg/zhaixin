@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c752fe6-a1fc-4420-bae0-5dc15a537c67",
+  "path": "flutter-dev",
+  "path_key": "flutter-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

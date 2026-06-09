@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ca901e8-0faa-40d9-aecb-0b47d3faf723",
+  "path": "caldav-calendar",
+  "path_key": "caldav-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4a6192e-8f4f-4880-a9ee-547ee048a9c0",
+  "path": "flyai",
+  "path_key": "flyai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ec59bc0-309a-4ba1-a1a8-5fa7eeb5aaca",
+  "path": "ecommerce-copywriter",
+  "path_key": "ecommerce-copywriter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

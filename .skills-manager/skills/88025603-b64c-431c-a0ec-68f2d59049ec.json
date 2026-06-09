@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88025603-b64c-431c-a0ec-68f2d59049ec",
+  "path": "healthcheck",
+  "path_key": "healthcheck",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

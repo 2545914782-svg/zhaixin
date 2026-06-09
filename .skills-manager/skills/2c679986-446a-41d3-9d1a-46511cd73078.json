@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c679986-446a-41d3-9d1a-46511cd73078",
+  "path": "fullstack-dev",
+  "path_key": "fullstack-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

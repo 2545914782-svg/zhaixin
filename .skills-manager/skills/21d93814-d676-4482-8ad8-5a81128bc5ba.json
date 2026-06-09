@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21d93814-d676-4482-8ad8-5a81128bc5ba",
+  "path": "yt-competitive-analysis",
+  "path_key": "yt-competitive-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cdd5380-c74a-43a4-b125-fd0a95c40129",
+  "path": "edgeone-pages-deploy",
+  "path_key": "edgeone-pages-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

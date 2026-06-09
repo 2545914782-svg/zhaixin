@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61c624fc-8ae6-4607-9985-e51a3588df30",
+  "path": "api-gateway",
+  "path_key": "api-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

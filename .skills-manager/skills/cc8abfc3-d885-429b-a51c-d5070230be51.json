@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc8abfc3-d885-429b-a51c-d5070230be51",
+  "path": "cloudbase",
+  "path_key": "cloudbase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

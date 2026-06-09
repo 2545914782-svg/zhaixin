@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8e2d728-3766-4487-8f1b-19586c23bdd6",
+  "path": "khazix-writer",
+  "path_key": "khazix-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

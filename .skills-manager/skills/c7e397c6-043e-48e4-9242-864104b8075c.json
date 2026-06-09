@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7e397c6-043e-48e4-9242-864104b8075c",
+  "path": "tencentcloud-cls",
+  "path_key": "tencentcloud-cls",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f5d2ddd-9118-4a00-b6ee-180145b8e82a",
+  "path": "cnb-skill",
+  "path_key": "cnb-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6573a66b-10da-4338-889d-db794669655d",
+  "path": "qq-email",
+  "path_key": "qq-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

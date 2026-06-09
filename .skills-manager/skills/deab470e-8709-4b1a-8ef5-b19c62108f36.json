@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "deab470e-8709-4b1a-8ef5-b19c62108f36",
+  "path": "12306-train-assistant",
+  "path_key": "12306-train-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

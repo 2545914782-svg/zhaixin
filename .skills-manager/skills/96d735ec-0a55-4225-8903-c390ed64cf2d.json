@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96d735ec-0a55-4225-8903-c390ed64cf2d",
+  "path": "travel-cn",
+  "path_key": "travel-cn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

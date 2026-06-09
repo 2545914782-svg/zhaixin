@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d74818-8b5d-42e7-8f6f-6ec22bd4a142",
+  "path": "content-repurposer",
+  "path_key": "content-repurposer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

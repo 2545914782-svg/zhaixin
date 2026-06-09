@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53834417-62d3-4808-bd97-29b2c5d5f54b",
+  "path": "porteden-email",
+  "path_key": "porteden-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

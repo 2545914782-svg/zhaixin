@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81191317-393a-4e29-823b-27100c2aa979",
+  "path": "open-novel-writing",
+  "path_key": "open-novel-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

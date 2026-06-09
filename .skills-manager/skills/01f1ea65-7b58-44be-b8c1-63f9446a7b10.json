@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f1ea65-7b58-44be-b8c1-63f9446a7b10",
+  "path": "nano-banana-pro",
+  "path_key": "nano-banana-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83f58c09-5490-4849-be7d-6bdba17f386e",
+  "path": "lark-unified",
+  "path_key": "lark-unified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

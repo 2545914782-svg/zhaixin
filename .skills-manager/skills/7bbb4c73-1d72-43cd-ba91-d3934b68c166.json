@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bbb4c73-1d72-43cd-ba91-d3934b68c166",
+  "path": "browserwing",
+  "path_key": "browserwing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

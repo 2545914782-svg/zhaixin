@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "469fd3f2-afd0-4302-9269-d980b9edda3a",
+  "path": "news-summary",
+  "path_key": "news-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

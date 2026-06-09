@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0518be2-76f4-4f4a-bd72-3bb3b3a9958d",
+  "path": "crash-expert-skill",
+  "path_key": "crash-expert-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

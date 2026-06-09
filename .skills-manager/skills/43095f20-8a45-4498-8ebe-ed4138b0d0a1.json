@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43095f20-8a45-4498-8ebe-ed4138b0d0a1",
+  "path": "awesome-design-md",
+  "path_key": "awesome-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

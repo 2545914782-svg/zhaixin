@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f452453c-97b6-45f0-aad0-a2b09ab5be32",
+  "path": "aviation-weather",
+  "path_key": "aviation-weather",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9852ea8-1ea2-457c-bce4-1f06bcf58b66",
+  "path": "earnings-tracker",
+  "path_key": "earnings-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

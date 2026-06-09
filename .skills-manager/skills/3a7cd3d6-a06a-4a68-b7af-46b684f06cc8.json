@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a7cd3d6-a06a-4a68-b7af-46b684f06cc8",
+  "path": "content-factory",
+  "path_key": "content-factory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

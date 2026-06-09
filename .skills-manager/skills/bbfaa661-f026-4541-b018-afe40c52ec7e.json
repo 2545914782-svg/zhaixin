@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbfaa661-f026-4541-b018-afe40c52ec7e",
+  "path": "weiyun",
+  "path_key": "weiyun",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

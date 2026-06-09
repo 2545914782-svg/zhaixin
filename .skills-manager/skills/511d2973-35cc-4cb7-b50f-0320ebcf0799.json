@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "511d2973-35cc-4cb7-b50f-0320ebcf0799",
+  "path": "minimax-docx",
+  "path_key": "minimax-docx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

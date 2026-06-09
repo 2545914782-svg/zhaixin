@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fcbf308-2dc2-419e-8265-d0bc8777b0f8",
+  "path": "tencent-weather",
+  "path_key": "tencent-weather",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

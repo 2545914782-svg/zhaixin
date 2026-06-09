@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e7ed6cd-55fc-47dd-bcf7-8e27cf38f4fd",
+  "path": "guizang-ppt-skill",
+  "path_key": "guizang-ppt-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

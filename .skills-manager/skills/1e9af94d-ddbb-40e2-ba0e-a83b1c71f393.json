@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e9af94d-ddbb-40e2-ba0e-a83b1c71f393",
+  "path": "academic-tutor",
+  "path_key": "academic-tutor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

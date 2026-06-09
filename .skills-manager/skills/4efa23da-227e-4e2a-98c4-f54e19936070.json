@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4efa23da-227e-4e2a-98c4-f54e19936070",
+  "path": "react-native-dev",
+  "path_key": "react-native-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

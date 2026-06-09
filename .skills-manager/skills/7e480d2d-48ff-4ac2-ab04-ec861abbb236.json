@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e480d2d-48ff-4ac2-ab04-ec861abbb236",
+  "path": "resume-assistant",
+  "path_key": "resume-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

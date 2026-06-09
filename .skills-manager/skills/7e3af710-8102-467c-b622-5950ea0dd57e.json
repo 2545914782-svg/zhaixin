@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e3af710-8102-467c-b622-5950ea0dd57e",
+  "path": "team-ops",
+  "path_key": "team-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

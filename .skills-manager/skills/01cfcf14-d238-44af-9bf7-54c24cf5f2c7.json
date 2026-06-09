@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01cfcf14-d238-44af-9bf7-54c24cf5f2c7",
+  "path": "tencent-news",
+  "path_key": "tencent-news",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

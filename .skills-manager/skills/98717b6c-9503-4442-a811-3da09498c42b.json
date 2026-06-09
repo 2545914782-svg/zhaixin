@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98717b6c-9503-4442-a811-3da09498c42b",
+  "path": "dingtalk-unified",
+  "path_key": "dingtalk-unified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

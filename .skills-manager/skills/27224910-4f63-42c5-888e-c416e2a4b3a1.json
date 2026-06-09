@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27224910-4f63-42c5-888e-c416e2a4b3a1",
+  "path": "cloudflare",
+  "path_key": "cloudflare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

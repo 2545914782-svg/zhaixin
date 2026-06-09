@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecac4b11-3ebf-4b4c-a0fa-86e91eb61542",
+  "path": "skill-vetter",
+  "path_key": "skill-vetter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

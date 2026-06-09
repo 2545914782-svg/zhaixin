@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f84e6e4d-c555-4bd6-a78d-b88d96aca00a",
+  "path": "shippage",
+  "path_key": "shippage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

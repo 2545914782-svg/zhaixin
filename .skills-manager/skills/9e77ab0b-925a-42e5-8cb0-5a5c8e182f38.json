@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e77ab0b-925a-42e5-8cb0-5a5c8e182f38",
+  "path": "github-trending-cn",
+  "path_key": "github-trending-cn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

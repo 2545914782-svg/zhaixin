@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "664f4b9f-15df-4000-af48-ec53340fe419",
+  "path": "teachany",
+  "path_key": "teachany",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

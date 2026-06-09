@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab84f413-13ec-4184-a88d-ccd15febd6d8",
+  "path": "wechatpay-product-coupon",
+  "path_key": "wechatpay-product-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

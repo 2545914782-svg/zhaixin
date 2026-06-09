@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e03bbd0-6359-44eb-8526-22476ec641ac",
+  "path": "fintech-engineer",
+  "path_key": "fintech-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

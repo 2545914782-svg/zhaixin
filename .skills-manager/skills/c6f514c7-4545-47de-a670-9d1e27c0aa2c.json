@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6f514c7-4545-47de-a670-9d1e27c0aa2c",
+  "path": "revenue-intelligence",
+  "path_key": "revenue-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

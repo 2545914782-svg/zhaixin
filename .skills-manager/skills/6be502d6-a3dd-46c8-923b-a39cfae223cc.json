@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6be502d6-a3dd-46c8-923b-a39cfae223cc",
+  "path": "cn-ecommerce-search",
+  "path_key": "cn-ecommerce-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

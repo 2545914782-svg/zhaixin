@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e021ccfe-5b6a-4c19-8d56-08357f1743c8",
+  "path": "gifgrep",
+  "path_key": "gifgrep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

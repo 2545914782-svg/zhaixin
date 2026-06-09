@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3caa398d-d6e2-461a-98ce-5dbb0c208a37",
+  "path": "github-pages-auto-deploy",
+  "path_key": "github-pages-auto-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

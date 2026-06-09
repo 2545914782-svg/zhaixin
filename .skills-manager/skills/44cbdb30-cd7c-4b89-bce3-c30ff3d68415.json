@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44cbdb30-cd7c-4b89-bce3-c30ff3d68415",
+  "path": "responsiveness-check",
+  "path_key": "responsiveness-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

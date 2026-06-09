@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3765cfca-1d60-4353-8d62-31432017cc65",
+  "path": "edgeone",
+  "path_key": "edgeone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5975db16-1006-46d3-8edd-d3565bf30b01",
+  "path": "ctrip-wendao",
+  "path_key": "ctrip-wendao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

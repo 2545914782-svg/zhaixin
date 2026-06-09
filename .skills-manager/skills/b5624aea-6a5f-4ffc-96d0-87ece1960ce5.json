@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5624aea-6a5f-4ffc-96d0-87ece1960ce5",
+  "path": "qmd",
+  "path_key": "qmd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfd08753-4c83-4478-bd3f-c9c279a050bb",
+  "path": "conversion-ops",
+  "path_key": "conversion-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

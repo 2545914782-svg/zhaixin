@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ebb2a52-18c3-4f12-a3db-03b1a7901b6d",
+  "path": "pdfkit-py",
+  "path_key": "pdfkit-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

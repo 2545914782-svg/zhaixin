@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dad03729-4a41-4219-9952-20564d9b5568",
+  "path": "tencent-meeting-skill",
+  "path_key": "tencent-meeting-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

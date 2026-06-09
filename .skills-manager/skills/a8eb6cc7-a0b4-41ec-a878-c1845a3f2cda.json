@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8eb6cc7-a0b4-41ec-a878-c1845a3f2cda",
+  "path": "tencent-yuanbao-standard-search",
+  "path_key": "tencent-yuanbao-standard-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

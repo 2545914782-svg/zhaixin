@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2360d2d-dba2-4356-b16b-edf1058ce2ae",
+  "path": "hermes-tool-configuration",
+  "path_key": "hermes-tool-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

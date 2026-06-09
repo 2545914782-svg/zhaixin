@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d6775d6-c944-4561-83bd-cb0b09115daa",
+  "path": "tencentos-expert",
+  "path_key": "tencentos-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cefc4c2-0be6-40a4-9665-8f1965d3b76b",
+  "path": "study-planner",
+  "path_key": "study-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

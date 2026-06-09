@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bd06c01-01d4-41e0-bbd4-1f14556a906b",
+  "path": "web-deploy",
+  "path_key": "web-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

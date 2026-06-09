@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "680f1970-1258-495c-a3b8-2375964dd21a",
+  "path": "tencentcloud-cos",
+  "path_key": "tencentcloud-cos",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

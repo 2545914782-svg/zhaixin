@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e63f516d-412c-4a5e-a2cc-891ee212c63d",
+  "path": "skill-scanner",
+  "path_key": "skill-scanner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

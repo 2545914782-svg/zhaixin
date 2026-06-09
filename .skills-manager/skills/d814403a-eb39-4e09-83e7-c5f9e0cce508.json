@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d814403a-eb39-4e09-83e7-c5f9e0cce508",
+  "path": "skyline",
+  "path_key": "skyline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

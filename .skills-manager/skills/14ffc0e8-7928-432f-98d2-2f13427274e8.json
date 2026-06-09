@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14ffc0e8-7928-432f-98d2-2f13427274e8",
+  "path": "cloudflare-worker-builder",
+  "path_key": "cloudflare-worker-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

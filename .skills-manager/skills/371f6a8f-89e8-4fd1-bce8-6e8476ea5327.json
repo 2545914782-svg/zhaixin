@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "371f6a8f-89e8-4fd1-bce8-6e8476ea5327",
+  "path": "peekaboo",
+  "path_key": "peekaboo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

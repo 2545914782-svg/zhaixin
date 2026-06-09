@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "600630fc-e385-41e2-949b-9cec079304b1",
+  "path": "web-access",
+  "path_key": "web-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

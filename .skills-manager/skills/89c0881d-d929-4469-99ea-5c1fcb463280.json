@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89c0881d-d929-4469-99ea-5c1fcb463280",
+  "path": "seo-ops",
+  "path_key": "seo-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "GIF搜索",
+  "slug": "gifgrep",
+  "version": "1.0.1",
+  "installedAt": 1779551533817,
+  "source": "marketplace",
+  "iconSource": "gifgrep",
+  "preinstalledTemplate": true
+}

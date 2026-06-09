@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d267683-7fbd-4099-ac00-e71e0c18a1b5",
+  "path": "macro-monitor",
+  "path_key": "macro-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

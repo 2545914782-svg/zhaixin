@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be8b5525-3578-42a2-bc98-4e7d570ac2be",
+  "path": "tencent-survey",
+  "path_key": "tencent-survey",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

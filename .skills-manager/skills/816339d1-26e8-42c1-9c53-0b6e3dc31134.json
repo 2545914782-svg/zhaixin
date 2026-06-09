@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "816339d1-26e8-42c1-9c53-0b6e3dc31134",
+  "path": "things-mac",
+  "path_key": "things-mac",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

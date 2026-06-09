@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76399a74-915b-4b2b-9279-d3ffdbe4a2ed",
+  "path": "clawbrowser",
+  "path_key": "clawbrowser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

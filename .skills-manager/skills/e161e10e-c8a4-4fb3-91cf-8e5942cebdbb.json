@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e161e10e-c8a4-4fb3-91cf-8e5942cebdbb",
+  "path": "academic-translation",
+  "path_key": "academic-translation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

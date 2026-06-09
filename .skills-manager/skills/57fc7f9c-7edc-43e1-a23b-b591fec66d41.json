@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57fc7f9c-7edc-43e1-a23b-b591fec66d41",
+  "path": "maishou",
+  "path_key": "maishou",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

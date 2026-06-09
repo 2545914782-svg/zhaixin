@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c1446f4-59e9-4caa-908a-b468a99dd809",
+  "path": "yingmi-skill",
+  "path_key": "yingmi-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

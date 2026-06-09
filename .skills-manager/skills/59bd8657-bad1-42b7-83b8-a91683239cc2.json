@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59bd8657-bad1-42b7-83b8-a91683239cc2",
+  "path": "andonq",
+  "path_key": "andonq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

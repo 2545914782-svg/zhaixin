@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b38688a9-e18d-4ebd-9113-83f66408119f",
+  "path": "sag",
+  "path_key": "sag",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

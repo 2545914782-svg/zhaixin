@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa71a4a9-f6a4-4cb4-8f49-041ff586be4d",
+  "path": "wechatpay-basic-payment",
+  "path_key": "wechatpay-basic-payment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

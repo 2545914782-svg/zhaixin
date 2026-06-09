@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e42bd90b-1b13-4ee6-9087-83b699e26840",
+  "path": "imap-smtp-email",
+  "path_key": "imap-smtp-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

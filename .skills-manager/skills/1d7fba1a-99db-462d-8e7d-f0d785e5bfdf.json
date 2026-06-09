@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d7fba1a-99db-462d-8e7d-f0d785e5bfdf",
+  "path": "knowledge-framework-builder",
+  "path_key": "knowledge-framework-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

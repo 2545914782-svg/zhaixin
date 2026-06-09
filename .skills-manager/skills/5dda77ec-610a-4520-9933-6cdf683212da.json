@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dda77ec-610a-4520-9933-6cdf683212da",
+  "path": "futuapi",
+  "path_key": "futuapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

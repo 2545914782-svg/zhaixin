@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1485918d-40e3-4b45-af41-e73b2413aab4",
+  "path": "the-entrepreneurship-handbook",
+  "path_key": "the-entrepreneurship-handbook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

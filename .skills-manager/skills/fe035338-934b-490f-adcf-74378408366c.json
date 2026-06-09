@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe035338-934b-490f-adcf-74378408366c",
+  "path": "frontend-dev",
+  "path_key": "frontend-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

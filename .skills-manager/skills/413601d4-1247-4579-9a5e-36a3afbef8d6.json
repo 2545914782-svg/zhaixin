@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "413601d4-1247-4579-9a5e-36a3afbef8d6",
+  "path": "novel-writing",
+  "path_key": "novel-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

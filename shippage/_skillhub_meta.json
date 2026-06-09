@@ -1,0 +1,9 @@
+{
+  "name": "ShipPage",
+  "slug": "shippage",
+  "version": "1.2.0",
+  "installedAt": 1779551533825,
+  "source": "marketplace",
+  "iconSource": "shippage",
+  "preinstalledTemplate": true
+}

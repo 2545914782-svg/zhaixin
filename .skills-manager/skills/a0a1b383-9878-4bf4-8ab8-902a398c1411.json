@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0a1b383-9878-4bf4-8ab8-902a398c1411",
+  "path": "growth-engine",
+  "path_key": "growth-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

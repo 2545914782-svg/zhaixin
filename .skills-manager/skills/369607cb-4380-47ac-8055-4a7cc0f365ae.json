@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "369607cb-4380-47ac-8055-4a7cc0f365ae",
+  "path": "flights",
+  "path_key": "flights",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

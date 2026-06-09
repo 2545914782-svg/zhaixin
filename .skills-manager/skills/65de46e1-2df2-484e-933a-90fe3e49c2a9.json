@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65de46e1-2df2-484e-933a-90fe3e49c2a9",
+  "path": "agent-mbti",
+  "path_key": "agent-mbti",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

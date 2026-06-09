@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd11840c-fe1c-4618-834c-8f2b2e319196",
+  "path": "gog",
+  "path_key": "gog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

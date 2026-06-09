@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6397c94-1202-4bd4-a872-3ad22c4fb2ba",
+  "path": "airchina-travel-assistant",
+  "path_key": "airchina-travel-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a5bbbf1-bea8-4b30-9de9-4e1837b863bd",
+  "path": "smart-page",
+  "path_key": "smart-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7277a236-6f8b-4f5c-81aa-36bacb910a3c",
+  "path": "charity-finance-assistant",
+  "path_key": "charity-finance-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff6eb8e0-c49c-43a8-9e7d-5c959405ca07",
+  "path": "wecom-weisheng-scrm",
+  "path_key": "wecom-weisheng-scrm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

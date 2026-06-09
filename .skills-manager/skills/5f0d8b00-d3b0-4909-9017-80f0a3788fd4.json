@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f0d8b00-d3b0-4909-9017-80f0a3788fd4",
+  "path": "note-organizer",
+  "path_key": "note-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

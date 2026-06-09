@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3559faca-ce0e-4622-a07b-afd2f4b5903c",
+  "path": "darwin-skill",
+  "path_key": "darwin-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b582e989-e89c-4a09-8c65-18b09975eed4",
+  "path": "capability-evolver",
+  "path_key": "capability-evolver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

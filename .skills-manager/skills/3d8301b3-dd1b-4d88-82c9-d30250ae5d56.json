@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d8301b3-dd1b-4d88-82c9-d30250ae5d56",
+  "path": "tencent-ssv-techforgood",
+  "path_key": "tencent-ssv-techforgood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

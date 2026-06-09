@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39650343-0e04-43ab-892f-dcd3dba6f5f2",
+  "path": "stock-analysis",
+  "path_key": "stock-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

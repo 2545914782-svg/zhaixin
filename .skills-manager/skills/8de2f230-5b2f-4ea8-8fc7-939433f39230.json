@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8de2f230-5b2f-4ea8-8fc7-939433f39230",
+  "path": "material-organizer",
+  "path_key": "material-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5de1dc1-e63b-4449-af23-a5923361e023",
+  "path": "lexiang-knowledge-base",
+  "path_key": "lexiang-knowledge-base",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

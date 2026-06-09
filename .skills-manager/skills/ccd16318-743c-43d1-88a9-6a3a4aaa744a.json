@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccd16318-743c-43d1-88a9-6a3a4aaa744a",
+  "path": "video-frames",
+  "path_key": "video-frames",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Vercel Deploy",
+  "slug": "vercel-deploy",
+  "version": "1.0.0",
+  "installedAt": 1779551533825,
+  "source": "marketplace",
+  "iconSource": "vercel-deploy",
+  "preinstalledTemplate": true
+}

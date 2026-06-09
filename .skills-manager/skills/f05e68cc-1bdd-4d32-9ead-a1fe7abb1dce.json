@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f05e68cc-1bdd-4d32-9ead-a1fe7abb1dce",
+  "path": "finance-ops",
+  "path_key": "finance-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18122f17-acce-4478-b6f9-b9b26c8d47a0",
+  "path": "baidu-drive",
+  "path_key": "baidu-drive",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

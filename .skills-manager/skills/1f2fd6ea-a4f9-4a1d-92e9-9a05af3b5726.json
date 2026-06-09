@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f2fd6ea-a4f9-4a1d-92e9-9a05af3b5726",
+  "path": "workrally",
+  "path_key": "workrally",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

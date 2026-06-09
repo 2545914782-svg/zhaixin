@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8963e970-21de-493b-8230-522da0d54275",
+  "path": "task-alignment",
+  "path_key": "task-alignment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

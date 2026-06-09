@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "186571f8-5ce1-4b58-a1fb-73a467374483",
+  "path": "apple-notes",
+  "path_key": "apple-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

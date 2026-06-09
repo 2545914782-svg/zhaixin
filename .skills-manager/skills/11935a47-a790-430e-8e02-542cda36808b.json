@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11935a47-a790-430e-8e02-542cda36808b",
+  "path": "football-bayes",
+  "path_key": "football-bayes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

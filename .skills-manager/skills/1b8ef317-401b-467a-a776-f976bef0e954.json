@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b8ef317-401b-467a-a776-f976bef0e954",
+  "path": "westockdata",
+  "path_key": "westockdata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

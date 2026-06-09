@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6114bdd-fca1-497b-b3a8-5c0b3dbd8ff5",
+  "path": "migraq",
+  "path_key": "migraq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59d1eba0-f2f8-4e45-bcbd-b88352ccae05",
+  "path": "tencent-campus-recruit",
+  "path_key": "tencent-campus-recruit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

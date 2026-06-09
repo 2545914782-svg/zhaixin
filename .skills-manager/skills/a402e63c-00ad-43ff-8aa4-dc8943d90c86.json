@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a402e63c-00ad-43ff-8aa4-dc8943d90c86",
+  "path": "content-ops",
+  "path_key": "content-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

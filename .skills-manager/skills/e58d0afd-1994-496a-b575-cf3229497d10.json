@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e58d0afd-1994-496a-b575-cf3229497d10",
+  "path": "meituan-huisheng-coupon",
+  "path_key": "meituan-huisheng-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

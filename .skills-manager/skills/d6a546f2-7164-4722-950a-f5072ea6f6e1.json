@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6a546f2-7164-4722-950a-f5072ea6f6e1",
+  "path": "oracle",
+  "path_key": "oracle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

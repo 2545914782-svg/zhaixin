@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fed554a1-c1b2-4c43-9845-a44db1232e55",
+  "path": "ozon-1688-uploader",
+  "path_key": "ozon-1688-uploader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

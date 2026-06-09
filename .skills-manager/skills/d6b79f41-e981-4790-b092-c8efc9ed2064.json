@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6b79f41-e981-4790-b092-c8efc9ed2064",
+  "path": "tdesign-miniprogram",
+  "path_key": "tdesign-miniprogram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

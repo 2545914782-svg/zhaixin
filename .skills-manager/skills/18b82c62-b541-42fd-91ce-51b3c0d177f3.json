@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18b82c62-b541-42fd-91ce-51b3c0d177f3",
+  "path": "open-lesson",
+  "path_key": "open-lesson",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4e5b615-939b-49e5-97c3-6ac3919820fa",
+  "path": "html-deploy",
+  "path_key": "html-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f96e999-02e3-41b3-9216-a1ea225e4401",
+  "path": "shopify-admin-api",
+  "path_key": "shopify-admin-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

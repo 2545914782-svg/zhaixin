@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85053d7b-488d-40c4-a9ac-306c7d41319e",
+  "path": "plan-tracker",
+  "path_key": "plan-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

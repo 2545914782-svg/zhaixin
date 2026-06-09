@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc2e8d41-8fc0-4dd9-abaa-16d4a78cc053",
+  "path": "tencent-yunzhi",
+  "path_key": "tencent-yunzhi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbd50480-7001-4a11-9101-b7885972860c",
+  "path": "airbnb",
+  "path_key": "airbnb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

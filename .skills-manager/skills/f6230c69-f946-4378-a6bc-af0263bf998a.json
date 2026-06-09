@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6230c69-f946-4378-a6bc-af0263bf998a",
+  "path": "goal-tracker",
+  "path_key": "goal-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

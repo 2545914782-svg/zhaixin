@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02eb551d-14a3-4494-bc3b-3e38ba3166a2",
+  "path": "aviationstack-flight-tracker",
+  "path_key": "aviationstack-flight-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

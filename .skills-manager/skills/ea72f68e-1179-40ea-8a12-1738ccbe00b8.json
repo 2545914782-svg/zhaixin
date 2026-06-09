@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea72f68e-1179-40ea-8a12-1738ccbe00b8",
+  "path": "hermes-desktop-os1-native-macos-client",
+  "path_key": "hermes-desktop-os1-native-macos-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "aradotso/hermes-skills/hermes-desktop-os1-native-macos-client",
+    "subpath": "skills/hermes-desktop-os1-native-macos-client",
+    "branch": null
+  }
+}

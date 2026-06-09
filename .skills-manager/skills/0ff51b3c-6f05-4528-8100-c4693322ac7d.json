@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ff51b3c-6f05-4528-8100-c4693322ac7d",
+  "path": "browser-use",
+  "path_key": "browser-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

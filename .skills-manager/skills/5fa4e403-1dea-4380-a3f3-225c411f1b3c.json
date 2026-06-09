@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fa4e403-1dea-4380-a3f3-225c411f1b3c",
+  "path": "paper-quick-reader",
+  "path_key": "paper-quick-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

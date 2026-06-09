@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65aa688d-295b-4e4a-b2e0-3bf70b40ba99",
+  "path": "email-daily-summary",
+  "path_key": "email-daily-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

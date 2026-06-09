@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7774f364-ec0e-43dd-9d38-c29d540c4004",
+  "path": "stealth-browser",
+  "path_key": "stealth-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6e00313-3f36-42a1-aca9-5e59d41305c1",
+  "path": "ima-skills",
+  "path_key": "ima-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

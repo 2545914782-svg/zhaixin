@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "495e778d-75e9-4979-85b7-df19641bdb88",
+  "path": "caveman",
+  "path_key": "caveman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

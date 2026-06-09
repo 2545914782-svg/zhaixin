@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7617cb2a-1e80-4721-8148-1e8192699edb",
+  "path": "trello",
+  "path_key": "trello",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

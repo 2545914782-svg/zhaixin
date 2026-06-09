@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b065dc8-e464-4fe2-a59e-a4b817424e6f",
+  "path": "openclaw-assets-to-workbuddy",
+  "path_key": "openclaw-assets-to-workbuddy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

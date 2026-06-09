@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "263e3a97-90c4-4770-a7d3-2cf3205ca517",
+  "path": "neodata-financial-search",
+  "path_key": "neodata-financial-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

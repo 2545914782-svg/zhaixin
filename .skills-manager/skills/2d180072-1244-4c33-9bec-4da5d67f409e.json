@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d180072-1244-4c33-9bec-4da5d67f409e",
+  "path": "excalidraw-diagram",
+  "path_key": "excalidraw-diagram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

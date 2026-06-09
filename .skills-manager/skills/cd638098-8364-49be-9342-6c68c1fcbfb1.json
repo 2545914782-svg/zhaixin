@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd638098-8364-49be-9342-6c68c1fcbfb1",
+  "path": "autoresearch",
+  "path_key": "autoresearch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

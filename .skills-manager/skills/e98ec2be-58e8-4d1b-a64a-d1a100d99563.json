@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e98ec2be-58e8-4d1b-a64a-d1a100d99563",
+  "path": "tencent-musician-skills",
+  "path_key": "tencent-musician-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

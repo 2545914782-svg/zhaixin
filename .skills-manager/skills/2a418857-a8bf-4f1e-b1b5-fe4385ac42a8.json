@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a418857-a8bf-4f1e-b1b5-fe4385ac42a8",
+  "path": "novel",
+  "path_key": "novel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

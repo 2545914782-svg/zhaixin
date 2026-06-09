@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71ed582c-99e1-4f42-85ef-f77cf4f8dc96",
+  "path": "fadada-document-sign",
+  "path_key": "fadada-document-sign",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

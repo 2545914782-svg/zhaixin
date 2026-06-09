@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "072b81bf-3d18-4387-8907-672b1b1e4f77",
+  "path": "colleague-skill",
+  "path_key": "colleague-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

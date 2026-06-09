@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3e3358e-d734-42f1-b681-13e5e4f546ba",
+  "path": "admapix",
+  "path_key": "admapix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

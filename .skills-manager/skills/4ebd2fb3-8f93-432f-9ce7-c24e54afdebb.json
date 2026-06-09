@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ebd2fb3-8f93-432f-9ce7-c24e54afdebb",
+  "path": "weather",
+  "path_key": "weather",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

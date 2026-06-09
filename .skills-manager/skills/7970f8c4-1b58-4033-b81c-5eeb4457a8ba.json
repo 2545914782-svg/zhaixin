@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7970f8c4-1b58-4033-b81c-5eeb4457a8ba",
+  "path": "charity-writing-assistant",
+  "path_key": "charity-writing-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

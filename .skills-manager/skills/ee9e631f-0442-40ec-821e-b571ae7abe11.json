@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee9e631f-0442-40ec-821e-b571ae7abe11",
+  "path": "email-skill",
+  "path_key": "email-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

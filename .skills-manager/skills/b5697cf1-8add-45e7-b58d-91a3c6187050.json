@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5697cf1-8add-45e7-b58d-91a3c6187050",
+  "path": "web-performance-audit",
+  "path_key": "web-performance-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

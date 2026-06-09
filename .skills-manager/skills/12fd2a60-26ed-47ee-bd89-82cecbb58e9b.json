@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12fd2a60-26ed-47ee-bd89-82cecbb58e9b",
+  "path": "playwright-browser-automation",
+  "path_key": "playwright-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

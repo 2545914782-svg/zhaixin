@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "492fc318-8e27-4062-bec0-b2453e79c1c2",
+  "path": "ecomseer",
+  "path_key": "ecomseer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

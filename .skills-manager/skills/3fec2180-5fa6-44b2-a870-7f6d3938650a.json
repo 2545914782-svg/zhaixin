@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fec2180-5fa6-44b2-a870-7f6d3938650a",
+  "path": "kdocs",
+  "path_key": "kdocs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

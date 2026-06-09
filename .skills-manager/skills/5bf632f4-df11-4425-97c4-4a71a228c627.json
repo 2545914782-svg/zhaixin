@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5bf632f4-df11-4425-97c4-4a71a228c627",
+  "path": "podcast-ops",
+  "path_key": "podcast-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e816d8da-ea4a-496c-97dc-32183973287c",
+  "path": "outbound-engine",
+  "path_key": "outbound-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ace23441-27ec-4ffb-99ce-0d0419ec1ff3",
+  "path": "wacli",
+  "path_key": "wacli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

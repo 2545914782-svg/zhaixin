@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e40b4a67-3ad7-40ec-b491-45c3799571de",
+  "path": "openai-image-gen",
+  "path_key": "openai-image-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

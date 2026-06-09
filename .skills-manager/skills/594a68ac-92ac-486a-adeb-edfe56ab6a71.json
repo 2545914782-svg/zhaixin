@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "594a68ac-92ac-486a-adeb-edfe56ab6a71",
+  "path": "habit-tracker",
+  "path_key": "habit-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

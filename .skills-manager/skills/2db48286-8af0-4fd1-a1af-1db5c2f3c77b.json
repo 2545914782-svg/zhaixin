@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2db48286-8af0-4fd1-a1af-1db5c2f3c77b",
+  "path": "tapd-openapi",
+  "path_key": "tapd-openapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

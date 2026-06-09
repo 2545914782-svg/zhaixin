@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98a0cbc4-591e-4c98-91e3-a556774ca23b",
+  "path": "android-native-dev",
+  "path_key": "android-native-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

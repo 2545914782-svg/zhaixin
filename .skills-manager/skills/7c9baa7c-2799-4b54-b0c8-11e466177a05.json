@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c9baa7c-2799-4b54-b0c8-11e466177a05",
+  "path": "playwright-scraper-skill",
+  "path_key": "playwright-scraper-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
